@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f6f2" />
+  <meta name="description" content="제품과 사람을 연결하는 프로덕트 디자이너 김민서의 이력서와 작업 포트폴리오입니다." />
+  <title>김민서 — Product Designer</title>
+  <style>
+    :root {
+      --paper: #f5f6f2;
+      --ink: #182522;
+      --muted: #687570;
+      --line: #dce2dc;
+      --accent: #b9f36b;
+      --accent-dark: #38521f;
+      --surface: #fff;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Inter, Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .wrap { width: min(1160px, calc(100% - 56px)); margin: 0 auto; }
+    .topbar { height: 82px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 760; letter-spacing: -.04em; }
+    .brand-mark { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--accent); color: var(--accent-dark); font-size: 14px; }
+    .nav { display: flex; align-items: center; gap: 34px; color: #56635e; font-size: 13px; font-weight: 600; }
+    .nav a:hover, .text-link:hover { color: #638e32; }
+    .nav-cta { padding: 11px 17px; border: 1px solid var(--ink); border-radius: 999px; color: var(--ink); transition: .2s; }
+    .nav-cta:hover { background: var(--ink); color: white !important; }
+    .menu-btn { display: none; border: 0; background: transparent; font-size: 24px; color: var(--ink); cursor: pointer; }
+    .hero { min-height: 570px; display: grid; grid-template-columns: 1.13fr .87fr; gap: 60px; align-items: center; padding: 75px 0 90px; }
+    .eyebrow { display: flex; gap: 10px; align-items: center; margin-bottom: 24px; color: #587044; font-size: 11px; font-weight: 750; letter-spacing: .15em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: #7a9b59; }
+    h1 { max-width: 650px; margin: 0; font-size: clamp(48px, 6.1vw, 78px); line-height: 1.08; letter-spacing: -.075em; font-weight: 680; }
+    h1 .serif { font-family: var(--serif); font-weight: 400; font-style: italic; letter-spacing: -.07em; }
+    .hero-copy { max-width: 500px; margin: 25px 0 0; color: var(--muted); font-size: 16px; line-height: 1.85; word-break: keep-all; }
+    .hero-actions { display: flex; gap: 12px; align-items: center; margin-top: 32px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 11px; min-height: 48px; padding: 0 20px; border-radius: 999px; font-size: 13px; font-weight: 700; transition: transform .2s, background .2s; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { background: var(--ink); color: #fff; }
+    .button-secondary { border: 1px solid var(--line); background: transparent; }
+    .arrow { font-size: 17px; line-height: 1; }
+    .hero-art { position: relative; min-height: 365px; display: grid; place-items: center; }
+    .orbit { position: absolute; width: 340px; height: 340px; border: 1px solid #cbd4c9; border-radius: 50%; }
+    .orbit::before, .orbit::after { content: ""; position: absolute; border: 1px solid #d9dfd7; border-radius: 50%; }
+    .orbit::before { inset: 26px; }
+    .orbit::after { inset: 57px; }
+    .portrait { position: relative; z-index: 1; width: 230px; height: 278px; border-radius: 48% 48% 20px 20px; overflow: hidden; background: #e4e9df; }
+    .portrait svg { width: 100%; height: 100%; display: block; }
+    .float-note { position: absolute; z-index: 2; padding: 13px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 30px #243a2910; font-size: 11px; color: var(--muted); }
+    .float-note strong { display: block; color: var(--ink); font-size: 13px; margin-bottom: 3px; }
+    .note-top { top: 36px; right: 0; transform: rotate(3deg); }
+    .note-bottom { bottom: 34px; left: 5px; transform: rotate(-3deg); }
+    .availability { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: 11px; margin-top: 32px; }
+    .availability i { width: 7px; height: 7px; border-radius: 50%; background: #78a849; box-shadow: 0 0 0 4px #78a84920; }
+    .section { padding: 92px 0; border-top: 1px solid var(--line); }
+    .section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; margin-bottom: 38px; }
+    .section-kicker { margin: 0 0 12px; color: #72816e; font-size: 11px; font-weight: 750; letter-spacing: .15em; text-transform: uppercase; }
+    h2 { margin: 0; font-size: clamp(31px, 4vw, 44px); letter-spacing: -.06em; line-height: 1.15; }
+    .section-intro { max-width: 380px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; word-break: keep-all; }
+    .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .project { overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); transition: transform .25s, box-shadow .25s; }
+    .project:hover { transform: translateY(-5px); box-shadow: 0 18px 35px #233a2810; }
+    .project-visual { height: 250px; padding: 30px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .visual-lime { background: #d9efb7; }
+    .visual-lilac { background: #e4def0; }
+    .visual-blue { background: #d8e9e9; }
+    .visual-peach { background: #f3e0d2; }
+    .mock-window { width: min(100%, 410px); padding: 15px; border-radius: 12px; background: #fff; box-shadow: 0 18px 35px #25322b18; transform: rotate(-2deg); }
+    .mock-top { display: flex; gap: 4px; margin-bottom: 12px; }
+    .mock-top i { width: 5px; height: 5px; border-radius: 50%; background: #d2d7d2; }
+    .mock-body { display: grid; grid-template-columns: .8fr 1.2fr; gap: 12px; min-height: 120px; }
+    .mock-copy { padding: 12px 4px; }
+    .mock-line { width: 78%; height: 6px; margin: 0 0 8px; border-radius: 5px; background: #e5e9e4; }
+    .mock-line.big { width: 95%; height: 12px; background: #26372d; }
+    .mock-line.short { width: 53%; }
+    .mock-block { display: grid; place-items: center; border-radius: 8px; background: #c6e791; color: #3c5b21; font-size: 35px; font-weight: 800; letter-spacing: -.08em; }
+    .mock-block.purple { background: #c8b8e3; color: #493d60; }
+    .mock-block.blue { background: #abd1ce; color: #315f5a; }
+    .mock-block.peach { background: #f1c4a4; color: #85563a; }
+    .project-info { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 22px 23px 24px; }
+    .project-type { margin: 0 0 8px; color: #7a887d; font-size: 10px; font-weight: 750; letter-spacing: .11em; text-transform: uppercase; }
+    .project h3 { margin: 0; font-size: 19px; letter-spacing: -.04em; }
+    .project-desc { margin: 8px 0 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
+    .project-arrow { display: grid; place-items: center; flex: 0 0 34px; width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 50%; font-size: 16px; }
+    .about-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; }
+    .about-lead { max-width: 320px; font-family: var(--serif); font-size: 28px; line-height: 1.45; letter-spacing: -.04em; }
+    .about-body { color: var(--muted); font-size: 14px; line-height: 1.95; word-break: keep-all; }
+    .about-body p { margin: 0 0 16px; }
+    .skill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 25px; }
+    .skill { padding: 9px 13px; border: 1px solid var(--line); border-radius: 999px; color: #45544c; font-size: 11px; font-weight: 600; }
+    .experience-list { border-top: 1px solid var(--line); }
+    .experience { display: grid; grid-template-columns: 190px 1fr 210px; gap: 25px; padding: 27px 0; border-bottom: 1px solid var(--line); align-items: start; }
+    .exp-date { color: var(--muted); font-size: 12px; }
+    .exp-main h3 { margin: 0; font-size: 18px; letter-spacing: -.035em; }
+    .exp-main .company { margin: 5px 0 0; color: #718078; font-size: 12px; }
+    .exp-main .detail { max-width: 580px; margin: 12px 0 0; color: var(--muted); font-size: 12px; line-height: 1.75; }
+    .exp-tag { justify-self: end; padding: 7px 10px; border-radius: 999px; background: #e8eddf; color: #53634a; font-size: 10px; font-weight: 700; }
+    .contact { padding: 70px; border-radius: 22px; background: var(--ink); color: white; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+    .contact .section-kicker { color: #c2ed8a; }
+    .contact h2 { max-width: 650px; font-size: clamp(34px, 5vw, 56px); }
+    .contact p { margin: 18px 0 0; color: #b8c4bd; font-size: 13px; }
+    .contact-button { flex: 0 0 auto; padding: 15px 19px; border-radius: 999px; background: var(--accent); color: var(--accent-dark); font-size: 12px; font-weight: 750; }
+    footer { padding: 30px 0; display: flex; justify-content: space-between; color: var(--muted); font-size: 11px; }
+    footer .socials { display: flex; gap: 20px; }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 36px, 560px); }
+      .topbar { height: 68px; }
+      .menu-btn { display: block; }
+      .nav { display: none; position: absolute; z-index: 10; top: 68px; left: 0; right: 0; padding: 18px 22px 22px; flex-direction: column; align-items: stretch; gap: 0; background: var(--paper); border-bottom: 1px solid var(--line); }
+      .nav.open { display: flex; }
+      .nav a { padding: 14px 0; }
+      .nav .nav-cta { margin-top: 7px; text-align: center; padding: 12px; }
+      .hero { grid-template-columns: 1fr; gap: 5px; padding: 65px 0 70px; }
+      h1 { font-size: clamp(48px, 12vw, 68px); }
+      .hero-copy { font-size: 14px; }
+      .hero-art { min-height: 310px; margin-top: 15px; }
+      .orbit { width: 290px; height: 290px; }
+      .portrait { width: 195px; height: 235px; }
+      .note-top { right: 2px; top: 15px; }
+      .note-bottom { left: 0; bottom: 17px; }
+      .section { padding: 68px 0; }
+      .section-heading { display: block; margin-bottom: 26px; }
+      .section-intro { margin-top: 15px; }
+      .project-grid { grid-template-columns: 1fr; gap: 15px; }
+      .project-visual { height: 220px; }
+      .about-layout { grid-template-columns: 1fr; gap: 20px; }
+      .about-lead { margin: 0; max-width: 500px; font-size: 25px; }
+      .experience { grid-template-columns: 1fr auto; gap: 9px 14px; padding: 22px 0; }
+      .exp-date { grid-column: 1; }
+      .exp-tag { grid-column: 2; grid-row: 1; }
+      .exp-main { grid-column: 1 / -1; }
+      .contact { padding: 34px 26px; display: block; }
+      .contact h2 { font-size: 38px; }
+      .contact-button { display: inline-flex; margin-top: 26px; }
+      footer { gap: 14px; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#top" aria-label="김민서 홈"><span class="brand-mark">M</span><span>김민서<span style="color:#829087;font-weight:500"> / Portfolio</span></span></a>
+    <button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#work">작업</a><a href="#about">소개</a><a href="#experience">경력</a><a class="nav-cta" href="#contact">연락하기 <span class="arrow">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div class="hero-content">
+        <div class="eyebrow">Product Designer · Seoul, KR</div>
+        <h1>좋은 경험은<br />작은 <span class="serif">디테일</span>에서<br />시작됩니다.</h1>
+        <p class="hero-copy">복잡한 문제를 단순하고 따뜻한 경험으로 바꾸는 프로덕트 디자이너 김민서입니다. 사용자와 비즈니스가 함께 성장하는 제품을 만듭니다.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">프로젝트 보기 <span class="arrow">↓</span></a><a class="button button-secondary" href="mailto:minseo.kim@example.com">이메일 보내기 <span class="arrow">↗</span></a></div>
+        <div class="availability"><i></i> 새로운 기회를 열어두고 있습니다</div>
+      </div>
+      <div class="hero-art" aria-label="프로필 일러스트">
+        <div class="orbit"></div>
+        <div class="portrait">
+          <svg viewBox="0 0 240 290" role="img" aria-label="프로필 초상화 일러스트">
+            <rect width="240" height="290" fill="#e4e9df"/>
+            <circle cx="190" cy="52" r="34" fill="#c9dda8"/>
+            <path d="M34 290c8-61 39-93 86-93s80 32 87 93" fill="#58715e"/>
+            <path d="M84 202l36 34 36-34-9-27H95z" fill="#e7b99b"/>
+            <ellipse cx="120" cy="122" rx="56" ry="70" fill="#efc6a6"/>
+            <path d="M64 126c-9-66 18-99 65-98 42 1 70 26 63 91-11-13-17-29-21-47-26 19-59 26-101 24-1 12-2 21-6 30z" fill="#293b33"/>
+            <path d="M76 128c2 39 16 65 44 68 27 2 46-23 48-61-9 8-22 12-42 12-23 0-38-7-50-19z" fill="#efc6a6"/>
+            <path d="M94 124h13M134 124h13" stroke="#293b33" stroke-width="3" stroke-linecap="round"/>
+            <path d="M109 158c7 6 16 6 23 0" fill="none" stroke="#a66552" stroke-width="3" stroke-linecap="round"/>
+            <path d="M80 290c8-28 22-47 40-56 18 9 32 28 40 56" fill="#f5f6f2"/>
+            <path d="M111 232l9 15 9-15" fill="#c9dda8"/>
+          </svg>
+        </div>
+        <div class="float-note note-top"><strong>5년+ 경험</strong>디지털 제품 디자인</div>
+        <div class="float-note note-bottom"><strong>함께 더 나은 제품을</strong>리서치 · 전략 · 디자인</div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-heading reveal"><div><p class="section-kicker">Selected work · 2022—2025</p><h2>주요 프로젝트</h2></div><p class="section-intro">문제를 발견하고 팀과 함께 해결한 작업을 소개합니다. 각 프로젝트의 역할과 성과를 간결하게 정리했습니다.</p></div>
+        <div class="project-grid">
+          <a class="project reveal" href="#contact"><div class="project-visual visual-lime"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i></div><div class="mock-body"><div class="mock-copy"><div class="mock-line big"></div><div class="mock-line"></div><div class="mock-line short"></div></div><div class="mock-block">오늘의<br/>장보기</div></div></div></div><div class="project-info"><div><p class="project-type">E-commerce · Product design</p><h3>모아마켓 — 장보기 경험 개선</h3><p class="project-desc">탐색부터 결제까지의 흐름을 다시 설계해 구매 여정을 단순하게 만들었습니다.</p></div><span class="project-arrow">↗</span></div></a>
+          <a class="project reveal" href="#contact"><div class="project-visual visual-lilac"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i></div><div class="mock-body"><div class="mock-block purple">마음<br/>기록</div><div class="mock-copy"><div class="mock-line big"></div><div class="mock-line"></div><div class="mock-line short"></div></div></div></div></div><div class="project-info"><div><p class="project-type">Wellness · UX strategy</p><h3>온기 — 마음 기록 서비스</h3><p class="project-desc">매일의 감정을 부담 없이 기록하고 돌아볼 수 있도록 핵심 경험을 정의했습니다.</p></div><span class="project-arrow">↗</span></div></a>
+          <a class="project reveal" href="#contact"><div class="project-visual visual-blue"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i></div><div class="mock-body"><div class="mock-copy"><div class="mock-line big"></div><div class="mock-line"></div><div class="mock-line short"></div></div><div class="mock-block blue">함께<br/>배우기</div></div></div></div><div class="project-info"><div><p class="project-type">EdTech · Design system</p><h3>클래스온 — 학습 대시보드</h3><p class="project-desc">학습 데이터를 읽기 쉬운 정보로 바꾸고 일관된 화면 체계를 구축했습니다.</p></div><span class="project-arrow">↗</span></div></a>
+          <a class="project reveal" href="#contact"><div class="project-visual visual-peach"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i></div><div class="mock-body"><div class="mock-block peach">동네<br/>산책</div><div class="mock-copy"><div class="mock-line big"></div><div class="mock-line"></div><div class="mock-line short"></div></div></div></div></div><div class="project-info"><div><p class="project-type">Community · Mobile app</p><h3>어라운드 — 로컬 커뮤니티 앱</h3><p class="project-desc">지역 기반 탐색과 모임 참여를 연결하는 모바일 경험을 설계했습니다.</p></div><span class="project-arrow">↗</span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap about-layout">
+        <div class="reveal"><p class="section-kicker">A little about me</p><p class="about-lead">“좋은 디자인은<br/>사람의 시간을<br/>아껴준다고 믿습니다.”</p></div>
+        <div class="about-body reveal"><p>사용자의 맥락을 관찰하고, 팀이 함께 풀 수 있는 문제로 정리하는 일을 좋아합니다. 화면을 예쁘게 만드는 데서 멈추지 않고 제품이 실제로 쓰이는 순간까지 고민합니다.</p><p>스타트업과 성장 단계의 제품 팀에서 리서치, UX/UI 설계, 프로토타이핑, 디자인 시스템 구축을 경험했습니다. 서로 다른 의견을 하나의 방향으로 모으고, 작은 실험으로 더 나은 답을 찾습니다.</p><div class="skill-row"><span class="skill">UX 리서치</span><span class="skill">제품 전략</span><span class="skill">UI 디자인</span><span class="skill">프로토타이핑</span><span class="skill">디자인 시스템</span><span class="skill">Figma</span></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-heading reveal"><div><p class="section-kicker">Where I’ve been</p><h2>경력 및 학력</h2></div><p class="section-intro">함께 일하며 배운 것과 맡았던 역할을 시간순으로 정리했습니다.</p></div>
+        <div class="experience-list">
+          <article class="experience reveal"><div class="exp-date">2023.03 — 현재</div><div class="exp-main"><h3>시니어 프로덕트 디자이너</h3><p class="company">스튜디오 라운드 · 서울</p><p class="detail">커머스 앱의 탐색 및 구매 경험을 총괄하고, 제품·개발 팀과 지표 기반 개선을 진행했습니다.</p></div><span class="exp-tag">경력</span></article>
+          <article class="experience reveal"><div class="exp-date">2020.07 — 2023.02</div><div class="exp-main"><h3>프로덕트 디자이너</h3><p class="company">플로우랩 · 서울</p><p class="detail">초기 모바일 서비스의 UX/UI를 설계하고 사용성 테스트와 디자인 시스템 구축을 담당했습니다.</p></div><span class="exp-tag">경력</span></article>
+          <article class="experience reveal"><div class="exp-date">2016.03 — 2020.02</div><div class="exp-main"><h3>시각디자인 학사</h3><p class="company">서울대학교 디자인학부</p><p class="detail">브랜딩과 디지털 인터랙션을 공부하고 사용자 중심 디자인 프로젝트를 수행했습니다.</p></div><span class="exp-tag">학력</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="contact" style="border-top:0;padding-top:20px;padding-bottom:90px">
+      <div class="contact reveal"><div><p class="section-kicker">Let’s talk</p><h2>함께 만들 다음 이야기를 기다립니다.</h2><p>새로운 프로젝트나 협업 제안이 있다면 편하게 연락 주세요.</p></div><a class="contact-button" href="mailto:minseo.kim@example.com">minseo.kim@example.com <span class="arrow">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 김민서. 모든 권리 보유.</span><div class="socials"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="#top">Back to top ↑</a></div></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-btn');
+    const nav = document.querySelector('.nav');
+    menuButton.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.textContent = open ? '×' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.textContent = '☰';
+    }));
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+    }), { threshold: .12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
